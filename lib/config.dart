@@ -1,6 +1,6 @@
 /// Personal settings: every student gets different validation limits.
 /// TODO(P1): put YOUR student ID here (digits only). Everything else is computed.
-const studentId = '6700000000';
+const studentId = '67113282';
 
 int _digit(int fromEnd) =>
     int.parse(studentId[studentId.length - 1 - fromEnd]);
